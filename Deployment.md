@@ -1,0 +1,3 @@
+In this project we have a custom deployment pipeline which runs on GitHub Actions. This pipeline automatically builds the application, dockerizes it, and deploys it to google cloud run. This pipeline will run on merged PRs or direct pushes to main.
+
+The deployment can be viewed and tested here: [https://hiring-registration-system-tbomrea3iq-uw.a.run.app/](https://hiring-registration-system-tbomrea3iq-uw.a.run.app/)
