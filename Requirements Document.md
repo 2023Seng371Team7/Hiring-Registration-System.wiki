@@ -191,7 +191,7 @@ The system will have different user interfaces for the three user classes of app
 
 The style guide for the dashboard will be similar to that used by the popular employment-focused social media platform LinkedIn. The colors scheme will be blue, black and white as shown in Figure 1. The font to be used on the web application will be Open Sans, a highly readable and user friendly font style. 
 
-![Color style guide inspired by the design of LinkedIn.](colorstyle.jpeg)
+![Color style guide inspired by the design of LinkedIn.](colorstyle.png)
 
 Figure 1. Color style guide inspired by the design of LinkedIn. 
 
