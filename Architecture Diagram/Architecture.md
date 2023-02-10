@@ -1,0 +1,1 @@
+![Architecture diagram](Architecture.drawio.png)
