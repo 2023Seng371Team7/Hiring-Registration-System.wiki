@@ -1,1 +1,3 @@
 ![Architecture diagram](Architecture.drawio.png)
+
+The three user groups (Admins, HR Managers, Applicants) interact with the frontend portal, developed using React. This portal will connect with the backend APIs (developed using Django) which consists of the auth system (to authenticate HR managers), the Job Listing System (to manage job listings and job applications) and the Smart Search system (to deliver self-learning search system to applicants). The backend interacts with the databases set up on MongoDB Atlas cloud, and external APIs such as the OpenAI API to deliver the Smart Search feature.
