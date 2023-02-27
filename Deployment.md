@@ -12,4 +12,6 @@ The second pipeline "Bump a new software version" automates the process of incre
 The Deployments can be visualised as the following diagram:
 ![](https://raw.githubusercontent.com/2023Seng371Team7/Hiring-Registration-System/main/assets/CI%20CD%20Diagram.drawio.png) 
 
-The deployment can be viewed and tested here: [https://hiring-registration-system-tbomrea3iq-uw.a.run.app/](https://hiring-registration-system-tbomrea3iq-uw.a.run.app/)
+The deployment can be viewed and tested here: 
+Prod: [https://hiring-registration-system-prod-tbomrea3iq-uw.a.run.app/](hiring-registration-system-prod-tbomrea3iq-uw.a.run.app)
+Staging: [https://hiring-registration-system-stage-tbomrea3iq-uw.a.run.app/](hiring-registration-system-stage-tbomrea3iq-uw.a.run.app)
