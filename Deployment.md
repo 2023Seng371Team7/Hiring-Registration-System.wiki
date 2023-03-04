@@ -20,6 +20,7 @@ Therefore tools we've used for the CI/CD pipeline:
 * GitHub Actions
 * Docker (images that are deployed)
 * GCP (Google Cloud Platform)
+* Django Testing Framework and Faker (for fake data for tests)
 
 Reasons we chose specific tools over others:
 * GitHub Actions : Because it was easier to configure and setup than Jenkins as our project was already in Github (we didn't have to give access keys for the project since GitHub had access to it)
