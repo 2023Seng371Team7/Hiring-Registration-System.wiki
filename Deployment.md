@@ -15,3 +15,13 @@ The Deployments can be visualised as the following diagram:
 The deployment can be viewed and tested here:   
 Prod: [https://hiring-registration-system-prod-tbomrea3iq-uw.a.run.app/](https://hiring-registration-system-prod-tbomrea3iq-uw.a.run.app/)  
 Staging: [https://hiring-registration-system-stage-tbomrea3iq-uw.a.run.app/](https://hiring-registration-system-stage-tbomrea3iq-uw.a.run.app/)
+
+Therefore tools we've used for the CI/CD pipeline:
+* GitHub Actions
+* Docker (images that are deployed)
+* GCP (Google Cloud Platform)
+
+Reasons we chose specific tools over others:
+* GitHub Actions : Because it was easier to configure and setup than Jenkins as our project was already in Github (we didn't have to give access keys for the project since GitHub had access to it)
+* Docker: Our team had already previous experience with Docker so it was easier to setup and get started than using alternatives like Podman
+* GCP : We didn't have our own server and our team already had an account in GCP so this was a good option for us.
