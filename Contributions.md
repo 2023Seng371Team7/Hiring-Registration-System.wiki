@@ -6,7 +6,7 @@ Albie: Uploaded Documents to wiki, Deployed Django backend template
 
 Kevin: Developed Figma Prototypes, Developed Login Frontend
 
-Lydia: 
+Lydia: Developed Figma prototypes
 
 Brennan: 
 
@@ -16,6 +16,6 @@ Albie: Worked on Auth API endpoint + Deployed MongoDB Atlas DB and added databas
 
 Kevin: Worked on Frontend Functionality, UI for Job Listings
 
-Lydia:
+Lydia: Worked on UI for Sign in, sign up and job listing pages
 
 Brennan: 
