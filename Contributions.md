@@ -8,7 +8,7 @@ Kevin: Developed Figma Prototypes, Developed Login Frontend
 
 Lydia: Developed Figma prototypes
 
-Brennan: 
+Brennan: Created initial project structure. Wrote basic CI/CD pipelines. Wrote build scripts for application. Created basic deployment
 
 ## Assignment 2
 
@@ -18,4 +18,4 @@ Kevin: Worked on Frontend Functionality, UI for Job Listings
 
 Lydia: Worked on UI for Sign in, sign up and job listing pages
 
-Brennan: 
+Brennan: Created advanced build and test pipelines. Developed out PR and dev workflows. Small backend development contributions.
