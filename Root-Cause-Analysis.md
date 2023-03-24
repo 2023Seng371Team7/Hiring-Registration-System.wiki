@@ -33,6 +33,14 @@ Every job listing should have a start date and location specifically listed to i
 The cause of this requirement is to avoid clashing with previous or similar titled job postings. The effect is that the candidates are well informed on the start date and the location of the job posting they are applying to.
 #### Fishbone:
 
+### Requirement 4:
+Application does not have to support Multi-Factor Authentication
+#### Description / Overview:
+Clients removed the requirement for MFA requirement for the application
+#### Cause and Effect: 
+In the planning and requirement stage, an oversight was made regarding project deadlines and feature velocity. This was caused by the requirements team not fully understanding the breadth of the requirements, as well as the extent of the scope of work.
+#### Fishbone:
+
 ### Requirement 5:
 Job Applicants should be able to sign on to the application
 #### Description / Overview
