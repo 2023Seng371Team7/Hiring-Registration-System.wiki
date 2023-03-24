@@ -18,9 +18,9 @@ The main cause for this new requirement is that applicants need to be able to so
 
 ### Requirement 2:
  The company title should also be displayed in the listing. 
-####Description / Overview:
+#### Description / Overview:
 Every Job Listing in the Hiring Registration should have the title of the company displayed. This will help applicants sort out what companies they wish to apply to.
-####Cause and Effect
+#### Cause and Effect
 The main cause of this is that applicants would have to spend time looking at each description to figure out which company they are applying to. Effect of this requirement would save time for applicants looking to apply to certain companies rather than just a broad role.
 #### Fishbone
 
