@@ -8,9 +8,9 @@ Every applicant/user should be able to sort their listing based on the attribute
 The main cause for this new requirement is that applicants need to be able to sort their job listing based on attributes again to save time. The cause of this is because certain applicants might only want to look at a job that was posted earlier than a certain date. The cause of this might be that an applicant might think that it will help them stand out by applying earlier. The cause of this is the fact that HR teams might look at the first applicants first before moving on to other applicants.
 #### Fishbone
 
+![RCA1](RCA1.png)
 
-
-
+![Architecture diagram](Architecture.drawio.png)
 
 
 
