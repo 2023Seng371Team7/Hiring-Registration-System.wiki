@@ -42,5 +42,6 @@ Analyze requirements process to understand the impact of a patient and well mana
 * **Metric 6:** High Priority Filtered Lead Time for Changes
 
 
-
+### Goal Quality Metric Diagram 
+![Goal Quality Metric](GoalQualityMetric.png)
 
